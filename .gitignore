@@ -1,0 +1,32 @@
+# ----------------------------
+# Python cache & compiled files
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+# ----------------------------
+# Virtual environment
+# ----------------------------
+venv/
+env/
+.venv/
+downloads/
+# ----------------------------
+# Google API credentials / tokens
+# ----------------------------
+token.pickle
+client_secret.json
+
+# ----------------------------
+# OS generated files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Logs / temporary files
+# ----------------------------
+*.log
+*.tmp
